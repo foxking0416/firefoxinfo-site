@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="合併帳戶">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f1f1f"/>
+      <stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#f77f00" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#f77f00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="360" fill="url(#bg)"/>
+  <rect width="600" height="360" fill="url(#glow)"/>
+
+  <!-- faint grid -->
+  <g stroke="#2a2a2a" stroke-width="0.6" opacity="0.45">
+    <line x1="0" y1="60" x2="600" y2="60"/>
+    <line x1="0" y1="120" x2="600" y2="120"/>
+    <line x1="0" y1="180" x2="600" y2="180"/>
+    <line x1="0" y1="240" x2="600" y2="240"/>
+    <line x1="0" y1="300" x2="600" y2="300"/>
+    <line x1="100" y1="0" x2="100" y2="360"/>
+    <line x1="200" y1="0" x2="200" y2="360"/>
+    <line x1="300" y1="0" x2="300" y2="360"/>
+    <line x1="400" y1="0" x2="400" y2="360"/>
+    <line x1="500" y1="0" x2="500" y2="360"/>
+  </g>
+
+  <!-- 來源帳戶（變空） → 目標帳戶 -->
+  <g font-family="'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', 'Noto Sans TC', sans-serif">
+    <g transform="translate(120, 60)">
+      <rect x="0" y="0" width="130" height="150" rx="8" fill="rgba(255,255,255,0.04)" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="6 4"/>
+      <text x="65" y="28" font-size="15" fill="#aaaaaa" text-anchor="middle">來源帳戶</text>
+      <text x="65" y="92" font-size="13" fill="#666666" text-anchor="middle">（保留為空帳戶）</text>
+    </g>
+    <!-- 搬移中的股票 -->
+    <g>
+      <rect x="268" y="92" width="64" height="20" rx="4" fill="rgba(247,127,0,0.25)" stroke="#f77f00" stroke-width="1"/>
+      <text x="300" y="107" font-size="12" fill="#ffffff" text-anchor="middle">股票</text>
+      <rect x="268" y="122" width="64" height="20" rx="4" fill="rgba(247,127,0,0.25)" stroke="#f77f00" stroke-width="1"/>
+      <text x="300" y="137" font-size="12" fill="#ffffff" text-anchor="middle">入出金</text>
+      <rect x="268" y="152" width="64" height="20" rx="4" fill="rgba(247,127,0,0.25)" stroke="#f77f00" stroke-width="1"/>
+      <text x="300" y="167" font-size="12" fill="#ffffff" text-anchor="middle">質押紀錄</text>
+      <path d="M 262 190 L 338 190" stroke="#f77f00" stroke-width="2.5" fill="none"/>
+      <path d="M 330 183 L 340 190 L 330 197" stroke="#f77f00" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(350, 60)">
+      <rect x="0" y="0" width="130" height="150" rx="8" fill="rgba(247,127,0,0.14)" stroke="#f77f00" stroke-width="1.6"/>
+      <text x="65" y="28" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">目標帳戶</text>
+      <rect x="18" y="48" width="94" height="14" rx="3" fill="rgba(255,255,255,0.12)"/>
+      <rect x="18" y="70" width="94" height="14" rx="3" fill="rgba(255,255,255,0.12)"/>
+      <rect x="18" y="92" width="94" height="14" rx="3" fill="rgba(247,127,0,0.35)"/>
+      <rect x="18" y="114" width="94" height="14" rx="3" fill="rgba(247,127,0,0.35)"/>
+    </g>
+  </g>
+
+  <!-- title -->
+  <text x="300" y="290" font-family="'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', 'Noto Sans TC', sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="3">合併帳戶</text>
+  <line x1="265" y1="306" x2="335" y2="306" stroke="#f77f00" stroke-width="3" stroke-linecap="round"/>
+  <text x="300" y="332" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#888888" text-anchor="middle" letter-spacing="4">MERGE  ·  PREVIEW  ·  UNDO</text>
+</svg>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教學：帳戶匯總 - StockKeeper</title>
+    <meta name="description" content="StockKeeper 帳戶匯總教學：把多個證券帳戶合在一起看總市值、成本、損益與年化報酬率，台股、美股可放同一個群組並換算台幣，還能畫出合計的庫存損益走勢圖。">
+    <link rel="canonical" href="https://www.firefoxinfo.com/StockKeeper/tutorials/tutorial_帳戶匯總.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="火狐資訊 StockKeeper">
+    <meta property="og:title" content="教學：帳戶匯總 - StockKeeper">
+    <meta property="og:description" content="多個帳戶合在一起看總市值、成本、損益與年化報酬率，台股、美股可放同一個群組並換算台幣。">
+    <meta property="og:url" content="https://www.firefoxinfo.com/StockKeeper/tutorials/tutorial_帳戶匯總.html">
+    <meta property="og:image" content="https://www.firefoxinfo.com/StockKeeper/images/hero/main-app.png">
+    <meta property="og:locale" content="zh_TW">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="教學：帳戶匯總 - StockKeeper">
+    <meta name="twitter:description" content="多個帳戶合在一起看總市值、成本、損益與年化報酬率，台股、美股可放同一個群組並換算台幣。">
+    <meta name="twitter:image" content="https://www.firefoxinfo.com/StockKeeper/images/hero/main-app.png">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../FoxInfo.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="../FoxInfo.ico">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="/" class="logo-link" title="回到火狐資訊首頁"><img src="../images/FoxInfo_Big.png" alt="火狐資訊 Logo" class="logo"></a>
+            <h1><a href="/" class="brand-parent" title="回到火狐資訊首頁">火狐資訊</a> - StockKeeper</h1>
+            <button class="hamburger-menu-toggle" aria-label="Toggle navigation">
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html#intro">回首頁</a></li>
+                    <li><a href="../index.html#features">程式特點</a></li>
+                    <li><a href="../index.html#tutorials">教學</a></li>
+                    <li><a href="../index.html#download">下載</a></li>
+                    <li><a href="../index.html#contact">聯絡方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="tutorial-detail-section">
+            <div class="container">
+                <h2>帳戶匯總</h2>
+                <div class="tutorial-content">
+
+                    <p>很多人有不只一個證券帳戶：自己的、家人的、不同券商的、台股和美股的。
+                        想知道「全部加起來到底賺多少」，以前只能一個一個帳戶看、再自己用計算機加總。<br>
+                        StockKeeper 的「<span class="highlight-field">帳戶匯總</span>」可以把多個帳戶合在一起看
+                        <span class="highlight-field-blue">總市值、持有成本、損益、年化報酬率</span>，還能看到每一檔股票在所有帳戶裡的合計。</p>
+                    <p><span class="highlight-field">放心使用：</span>帳戶匯總只是把數字「合起來看」，<span class="highlight-field-blue">不會改動任何帳戶的資料</span>。
+                        如果你是真的要把一個不用的帳戶併到另一個帳戶，請改用「<a href="tutorial_合併帳戶.html">合併帳戶</a>」。</p>
+
+                    <h3>1、開啟帳戶匯總</h3>
+                    <p>兩種方式都可以：</p>
+                    <p>● 點帳戶分頁列<span class="highlight-field-blue">最左邊</span>的「<span class="highlight-field">帳戶匯總</span>」按鈕。</p>
+                    <p>● 或從選單「<span class="highlight-field">檔案 → 帳戶匯總...</span>」。</p>
+                    <!-- <img src="../images/Tutorial/帳戶匯總/開啟帳戶匯總.png" alt="分頁列最左邊的帳戶匯總按鈕" class="content-image"> -->
+
+                    <h3>2、畫面說明</h3>
+                    <p>視窗左邊是<span class="highlight-field-blue">匯總群組</span>與要包含的帳戶，右邊是匯總的結果：</p>
+                    <p>● <strong>上方總表</strong>：和主畫面每個帳戶的總表一樣的項目 ── 市值、持有成本、未實現損益、累計總成本、累計損益、<span class="highlight-field-blue">年化報酬率</span>、累計現金股利、手續費、交易稅…，數字是勾選帳戶的合計。</p>
+                    <p>● <strong>下方逐股表</strong>：每一檔股票在所有勾選帳戶裡的合計庫存、成本、平均成本、市值、<span class="highlight-field-blue">持股市值比</span>、損益與股利，最下面有總計列。</p>
+                    <p>● <strong>滑鼠提示</strong>：滑鼠移到股票名稱上，可以看到這檔股票在<span class="highlight-field-blue">各帳戶分別持有幾股</span>。</p>
+                    <!-- <img src="../images/Tutorial/帳戶匯總/Main.png" alt="帳戶匯總視窗" class="content-image"> -->
+                    <p><span class="highlight-field">年化報酬率怎麼算？</span>不是把各帳戶的年化報酬率平均，而是把所有帳戶的現金流合在一起<span class="highlight-field-blue">重新計算</span>，所以就是「這些帳戶當成一個帳戶」的年化報酬率。</p>
+
+                    <h3>3、建立匯總群組</h3>
+                    <p>你可以建立多個<span class="highlight-field">匯總群組</span>，例如「全家」、「只有我自己」、「美股」，各自勾選要包含哪些帳戶：</p>
+                    <p>● 點「<span class="highlight-field-blue">新增群組</span>」取一個名字，再到下方「包含的帳戶」<span class="highlight-field-blue">勾選帳戶</span>，勾選後立刻套用，右邊的數字馬上更新。</p>
+                    <p>● 在左上的群組清單<span class="highlight-field-blue">點一下</span>就能切換群組。</p>
+                    <p>● 群組可以「<span class="highlight-field-blue">重新命名</span>」或刪除（刪除群組只是刪掉這個組合，不會動到帳戶資料）。</p>
+                    <p>● 第一次開啟、還沒有任何群組時，程式會自動建立一個勾選所有帳戶的「<span class="highlight-field-blue">全部帳戶</span>」群組，它和其他群組一樣可以改名、刪除或改勾選。</p>
+                    <p>● 雲端模式下，群組設定會存在雲端，<span class="highlight-field-blue">換電腦也帶得走</span>。</p>
+                    <!-- <img src="../images/Tutorial/帳戶匯總/匯總群組.png" alt="新增群組與勾選帳戶" class="content-image"> -->
+
+                    <h3>4、計算範圍</h3>
+                    <p>左下的「<span class="highlight-field">計算範圍</span>」可以選：</p>
+                    <p>● <strong>顯示所有交易</strong>：包含已經賣光的股票（已實現損益、領過的股利都算）。</p>
+                    <p>● <strong>僅顯示目前庫存</strong>：只算現在還持有的股票。</p>
+                    <p>● <strong>僅顯示已無庫存</strong>：只算已經賣光的股票。</p>
+                    <p>每個群組<span class="highlight-field-blue">各自記住</span>自己的計算範圍，而且<span class="highlight-field-blue">不受帳戶主畫面設定的影響</span>：群組裡的每個帳戶都套用這裡的選項，並且每個帳戶各自判斷該股票還有沒有庫存。</p>
+
+                    <h3>5、台股、美股放在同一個群組</h3>
+                    <p>台股帳戶和美股帳戶可以勾在同一個群組裡。群組有美股帳戶時，左下的「<span class="highlight-field">美股金額</span>」可以選：</p>
+                    <p>● <strong>換算台幣（依最新匯率）</strong>：美股的金額乘上<span class="highlight-field-blue">最新一筆美金匯率</span>，和台股一起合計，上方會註明用的是哪一天的匯率。
+                        其中<span class="highlight-field-blue">年化報酬率</span>與<span class="highlight-field-blue">庫存損益圖表</span>會用每一筆、每一天<span class="highlight-field-blue">當時的匯率</span>換算，所以會反映匯率漲跌對報酬的影響。</p>
+                    <p>● <strong>保留美金</strong>：台幣和美金不能直接相加，所以表格與總表會分成「<span class="highlight-field-blue">台股小計（台幣）</span>」與「<span class="highlight-field-blue">美股小計（美金）</span>」兩段，各自計算。</p>
+                    <!-- <img src="../images/Tutorial/帳戶匯總/台美股換算台幣.png" alt="台股＋美股換算台幣" class="content-image"> -->
+                    <!-- <img src="../images/Tutorial/帳戶匯總/台美股保留美金.png" alt="台股＋美股保留美金，分兩段小計" class="content-image"> -->
+                    <p>● 換算台幣需要<span class="highlight-field-blue">雲端模式</span>（匯率來自雲端資料庫，為中央銀行收盤中價）；單機模式下美股只能保留美金。</p>
+                    <p>● 帳戶匯總的漲跌顏色一律使用<span class="highlight-field-blue">紅漲綠跌</span>，包含美股。</p>
+
+                    <h3>6、庫存損益圖表</h3>
+                    <p>點下方的「<span class="highlight-field">庫存損益圖表</span>」，會把群組裡每個帳戶的<span class="highlight-field-blue">庫存淨值與損益逐日相加</span>，畫成一張走勢圖（每個帳戶都用自己的手續費等設定計算）。</p>
+                    <p>● 圖表下方一樣有<span class="highlight-field-blue">年度／季／月報酬率</span>與<span class="highlight-field-blue">滾動一年報酬率</span>，以及<span class="highlight-field-blue">大盤對照</span>：群組有台股就比 0050、有美股就比 SPY，台股＋美股時兩個都會列出來，可以各自勾選。</p>
+                    <p>● 台股＋美股選「保留美金」時，兩種幣別無法畫在同一張圖，圖表按鈕會停用，請改成「換算台幣」。</p>
+                    <p>● 圖表需要雲端的歷史股價，請以<span class="highlight-field-blue">雲端模式</span>使用。</p>
+                    <!-- <img src="../images/Tutorial/帳戶匯總/庫存損益圖表.png" alt="帳戶匯總的庫存損益圖表與大盤對照" class="content-image"> -->
+
+                </div>
+                <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 火狐資訊. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

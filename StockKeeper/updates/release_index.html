@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>版本更新紀錄 - StockKeeper</title>
-  <meta name="description" content="StockKeeper 各版本完整更新紀錄，從 v3.6.0 融資交易記帳、v3.5.0 回測工具與指定賣出批次、v3.4.1 效能優化與問題修正、v3.4.0 股票質押記帳與股利匯費區間、v3.3.1 問題修正、v3.3.0 併購自動帶入與外觀自訂、v3.2.1 小數股數與預扣稅、v3.2.0 台股 + 美股雙市場、v3.1.0 雲端模式（本機儲存）與走勢圖框選、v3.0.0 雲端模式與歷史回溯，到歷代功能補強與問題修正一次掌握。">
+  <meta name="description" content="StockKeeper 各版本完整更新紀錄，從 v3.7.0 帳戶匯總與區間報酬率、v3.6.0 融資交易記帳、v3.5.0 回測工具與指定賣出批次、v3.4.1 效能優化與問題修正、v3.4.0 股票質押記帳與股利匯費區間、v3.3.1 問題修正、v3.3.0 併購自動帶入與外觀自訂、v3.2.1 小數股數與預扣稅、v3.2.0 台股 + 美股雙市場、v3.1.0 雲端模式（本機儲存）與走勢圖框選、v3.0.0 雲端模式與歷史回溯，到歷代功能補強與問題修正一次掌握。">
   <link rel="canonical" href="https://www.firefoxinfo.com/StockKeeper/updates/release_index.html">
 
   <meta property="og:type" content="website">
@@ -57,12 +57,71 @@
 
         <article class="changelog-content">
 
+          <!-- ========== v3.7.0 ========== -->
+          <section id="v3-7-0" class="version-section">
+            <div class="version-head">
+              <span class="version-pill">v3.7.0</span>
+              <span class="version-date">2026 / 12</span>
+              <span class="version-tag is-latest">最新</span>
+            </div>
+            <h3 class="version-title">帳戶匯總、區間報酬率與大盤比較、合併帳戶</h3>
+            <p>本版有三個新功能：
+              「<span class="highlight-field">帳戶匯總</span>」把多個帳戶合在一起看，台股、美股也能放在同一個群組；
+              走勢圖新增「<span class="highlight-field">區間報酬率</span>」，每一年、每一季的績效一目了然，還能和 0050、SPY 比較；
+              不再使用的帳戶可以用「<span class="highlight-field">合併帳戶</span>」整個併到另一個帳戶。
+              另外還有總表的前一交易日比較、股票一鍵移到最上面 / 最下面、啟動加速等改善。</p>
+
+            <h4>1、⭐ 全新功能：<span class="h4-hl">帳戶匯總</span></h4>
+            <p>自己的、家人的、不同券商的帳戶，想知道「全部加起來到底賺多少」，不用再自己按計算機了。</p>
+            <!-- <img src="../images/release/v3.7.0/帳戶匯總.png" alt="帳戶匯總視窗" class="content-image"> -->
+
+            <p>● <strong>多帳戶合計</strong>：上方是總表合計（市值、持有成本、損益、<span class="highlight-field-blue">年化報酬率</span>、股利、手續費…），下方是每一檔股票在所有帳戶裡的合計，滑鼠移到股票上可以看各帳戶分別持有幾股。只是合起來看，<span class="highlight-field-blue">不會改動任何帳戶資料</span>。</p>
+
+            <p>● <strong>匯總群組</strong>：可以建立多個群組（例如「全家」、「只有我自己」），各自勾選要包含的帳戶，點一下就能切換；每個群組有自己的<span class="highlight-field-blue">計算範圍</span>（所有交易 / 目前庫存 / 已無庫存）。</p>
+
+            <p>● <strong>台股、美股放在同一個群組</strong>：美股可選「<span class="highlight-field-blue">換算台幣</span>」（依最新匯率；年化報酬率與走勢圖逐日用當時匯率）或「<span class="highlight-field-blue">保留美金</span>」（分成台股、美股兩段小計）。</p>
+
+            <p>● <strong>庫存損益圖表</strong>：群組裡所有帳戶的庫存淨值與損益逐日相加，畫成一張走勢圖。</p>
+
+            <p>● 開啟方式：點帳戶分頁列<span class="highlight-field-blue">最左邊</span>的「帳戶匯總」按鈕，或「檔案 → 帳戶匯總...」。
+              詳細說明請見教學：<a href="../tutorials/tutorial_帳戶匯總.html">帳戶匯總</a>。</p>
+
+            <h4>2、📊 全新功能：<span class="h4-hl">區間報酬率與大盤比較</span></h4>
+            <p>走勢圖下方新增報酬率區塊，用來回答「我 2024 年賺了幾 %？2025 年呢？」這類檢討績效的問題。</p>
+            <!-- <img src="../images/release/v3.7.0/區間報酬率.png" alt="走勢圖下方的年度報酬率與大盤對照" class="content-image"> -->
+
+            <p>● <strong>年度 / 季 / 月報酬率</strong>：每個區間各自的報酬率，以長條圖顯示；也可以切換成「<span class="highlight-field-blue">滾動一年報酬率</span>」曲線，看任何一天往前一年的表現。</p>
+
+            <p>● <strong>時間加權報酬率（TWR）</strong>：加碼、減碼不會影響報酬率，只反映投資本身的表現，不同年度可以公平比較。</p>
+
+            <p>● <strong>和大盤比較</strong>：勾選「<span class="highlight-field-blue">對照 0050</span>」或「<span class="highlight-field-blue">對照 SPY</span>」，會並排顯示同期<span class="highlight-field-blue">買進持有、股利再投入</span>的報酬率，滑鼠移上去還會顯示和大盤的差距。台股＋美股的帳戶匯總會同時列出 0050 與 SPY。</p>
+
+            <p>● 帳戶走勢圖、個股走勢圖、帳戶匯總的圖表都有這個區塊；大盤對照需要<span class="highlight-field-blue">雲端模式</span>。</p>
+
+            <h4>3、🔀 全新功能：<span class="h4-hl">合併帳戶</span></h4>
+            <p>換了券商、不再使用的帳戶，可以用「<span class="highlight-field-blue">檔案 → 合併帳戶...</span>」把它的股票與入出金（含已結束的質押紀錄）整個搬到同市場的另一個帳戶。</p>
+            <p>● 合併前會先列出<span class="highlight-field-blue">兩個帳戶的設定差異</span>，以及每一檔股票<span class="highlight-field-blue">合併前後的數字</span>，確認後才執行。</p>
+            <p>● 合併後可以用「復原」還原（純雲端模式除外）。
+              詳細說明請見教學：<a href="../tutorials/tutorial_合併帳戶.html">合併帳戶</a>。</p>
+
+            <h4>4、🧾 <span class="h4-hl">匯入對帳單：事後退佣帳戶</span></h4>
+            <p>● 手續費設為「<span class="highlight-field-blue">事後退還</span>」的帳戶，匯入對帳單時可以填入手續費折扣，匯入後和手動新增一樣顯示<span class="highlight-field-blue">退佣後的手續費</span>。</p>
+
+            <h4>5、🎨 <span class="h4-hl">介面與其他改善</span></h4>
+            <p>● <strong>總表比較前一交易日</strong>：市值、持有成本、未實現損益、累計總成本、累計損益後面，用括號顯示<span class="highlight-field-blue">和前一個交易日相比的增減</span>（雲端模式）。</p>
+            <p>● <strong>股票一鍵移到最上面 / 最下面</strong>：股票清單左側新增兩個按鈕，選取的股票可以直接移到清單的最上面或最下面。</p>
+            <p>● <strong>個股走勢圖、個股時序列表</strong>：在庫存表的股票上按右鍵，可以直接開啟這檔股票的「<span class="highlight-field-blue">個股歷史庫存損益圖表</span>」與「<span class="highlight-field-blue">個股時序列表</span>」（雲端模式）。</p>
+            <p>● <strong>損益平衡價設定</strong>：在「<span class="highlight-field-blue">各項計算設定</span>」可以選擇損益平衡價要用「持有成本」或「累計成本（扣除已領股利）」計算，以及是否預扣賣出的交易稅與手續費（手續費可設折扣）。</p>
+            <p>● <strong>介面字體</strong>：新增「<span class="highlight-field-blue">顯示 → 使用字體</span>」可切換介面字體；原本調整大小的選項改名為「字型大小」。</p>
+            <p>● <strong>檢查更新</strong>：新增「<span class="highlight-field-blue">說明 → 檢查更新</span>」，隨時手動確認有沒有新版本；檢查失敗時會說明原因，並提供手動下載的方式。</p>
+            <p>● <strong>啟動更快</strong>：股票代碼、股利、分割、減資、併購、休市日與最新股價改為儲存在本機，雲端資料沒有更新時就不重新下載，開啟程式更快。</p>
+          </section>
+
           <!-- ========== v3.6.0 ========== -->
           <section id="v3-6-0" class="version-section">
             <div class="version-head">
               <span class="version-pill">v3.6.0</span>
               <span class="version-date">2026 / 10</span>
-              <span class="version-tag is-latest">最新</span>
             </div>
             <h3 class="version-title">融資交易記帳</h3>
             <p>本版最大亮點是全新的「<span class="highlight-field">融資交易記帳</span>」：融資買進、融資賣出、現金償還、融資利息與維持率全部可以記錄，
@@ -598,6 +657,7 @@
           <div class="toc-sticky">
             <h4 class="toc-title">版本</h4>
             <ul class="toc-list">
+              <li><a href="#v3-7-0"><span class="toc-version">v3.7.0</span><span class="toc-date">2026/12</span></a></li>
               <li><a href="#v3-6-0"><span class="toc-version">v3.6.0</span><span class="toc-date">2026/10</span></a></li>
               <li><a href="#v3-5-0"><span class="toc-version">v3.5.0</span><span class="toc-date">2026/09</span></a></li>
               <li><a href="#v3-4-1"><span class="toc-version">v3.4.1</span><span class="toc-date">2026/09</span></a></li>

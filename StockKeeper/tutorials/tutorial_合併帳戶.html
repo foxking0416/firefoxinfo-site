@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教學：合併帳戶 - StockKeeper</title>
+    <meta name="description" content="StockKeeper 合併帳戶教學：不再使用的證券帳戶，可以把股票、入出金與已結束的質押紀錄搬到同市場的另一個帳戶，合併前會列出設定差異與合併前後的數字。">
+    <link rel="canonical" href="https://www.firefoxinfo.com/StockKeeper/tutorials/tutorial_合併帳戶.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="火狐資訊 StockKeeper">
+    <meta property="og:title" content="教學：合併帳戶 - StockKeeper">
+    <meta property="og:description" content="把不再使用的帳戶的股票、入出金搬到同市場的另一個帳戶，合併前先預覽差異。">
+    <meta property="og:url" content="https://www.firefoxinfo.com/StockKeeper/tutorials/tutorial_合併帳戶.html">
+    <meta property="og:image" content="https://www.firefoxinfo.com/StockKeeper/images/hero/main-app.png">
+    <meta property="og:locale" content="zh_TW">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="教學：合併帳戶 - StockKeeper">
+    <meta name="twitter:description" content="把不再使用的帳戶的股票、入出金搬到同市場的另一個帳戶，合併前先預覽差異。">
+    <meta name="twitter:image" content="https://www.firefoxinfo.com/StockKeeper/images/hero/main-app.png">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../FoxInfo.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="../FoxInfo.ico">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="/" class="logo-link" title="回到火狐資訊首頁"><img src="../images/FoxInfo_Big.png" alt="火狐資訊 Logo" class="logo"></a>
+            <h1><a href="/" class="brand-parent" title="回到火狐資訊首頁">火狐資訊</a> - StockKeeper</h1>
+            <button class="hamburger-menu-toggle" aria-label="Toggle navigation">
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+                <span class="hamburger-icon"></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html#intro">回首頁</a></li>
+                    <li><a href="../index.html#features">程式特點</a></li>
+                    <li><a href="../index.html#tutorials">教學</a></li>
+                    <li><a href="../index.html#download">下載</a></li>
+                    <li><a href="../index.html#contact">聯絡方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="tutorial-detail-section">
+            <div class="container">
+                <h2>合併帳戶</h2>
+                <div class="tutorial-content">
+
+                    <p>換了券商、或是把某個帳戶的股票全部轉到另一個帳戶之後，原本的帳戶就不再使用了。
+                        但它的交易紀錄、已實現損益、領過的股利還是你投資歷史的一部分，直接刪掉很可惜。<br>
+                        「<span class="highlight-field">合併帳戶</span>」可以把<span class="highlight-field-blue">來源帳戶</span>的股票與入出金，
+                        整個搬到<span class="highlight-field-blue">同市場的另一個帳戶</span>，從此只要看一個帳戶就好。</p>
+                    <p><span class="highlight-field">只是想合起來看？</span>如果你只是想看多個帳戶加起來的數字、不想改動資料，請改用「<a href="tutorial_帳戶匯總.html">帳戶匯總</a>」。</p>
+
+                    <h3>1、開啟合併帳戶</h3>
+                    <p>從選單「<span class="highlight-field">檔案 → 合併帳戶...</span>」開啟。</p>
+                    <p>● <strong>來源帳戶</strong>：要被合併、之後不再使用的帳戶（預設是目前所在的分頁）。</p>
+                    <p>● <strong>合併到</strong>：要接收股票的目標帳戶，只能選<span class="highlight-field-blue">同市場</span>的帳戶（台股併台股、美股併美股）。</p>
+                    <!-- <img src="../images/Tutorial/合併帳戶/Main.png" alt="合併帳戶視窗" class="content-image"> -->
+
+                    <h3>2、合併前先預覽</h3>
+                    <p>選好兩個帳戶後，視窗會先列出合併會帶來的變化，確認沒問題再按「<span class="highlight-field">合併</span>」：</p>
+                    <p>● <strong>設定差異</strong>：兩個帳戶的設定（例如手續費折扣、最低手續費、計算方式）不同時會<span class="highlight-field-blue">逐項列出</span>。
+                        合併後一律以<span class="highlight-field-blue">目標帳戶的設定</span>計算，所以來源帳戶的數字可能會因此改變。</p>
+                    <p>● <strong>合併前後的數字</strong>：每一檔股票的庫存股數、現股總成本、已實現損益、累計現金股利，合併前（兩個帳戶相加）與合併後的數字並列，有變動的會<span class="highlight-field-blue">標色</span>提醒。</p>
+                    <p>按下「合併」後還會再跳出一次確認。</p>
+
+                    <h3>3、合併時會做什麼</h3>
+                    <p>● <strong>股票</strong>：來源帳戶的每一檔股票都搬到目標帳戶；兩邊都有的股票，交易紀錄會合在一起，依日期重新計算。</p>
+                    <p>● <strong>入出金</strong>：來源帳戶的入出金紀錄一併搬過去。</p>
+                    <p>● <strong>依股票分開記的設定</strong>（例如某檔股票手動修改的股利）：目標帳戶沒有設定的才會帶入；兩邊都有手動修改股利時，會依兩個帳戶的股數相加。</p>
+                    <p>● <strong>質押紀錄</strong>（台股）：已經結束的質押紀錄會一起搬過去，保留完整歷史。</p>
+                    <p>● <strong>來源帳戶</strong>：合併後保留為<span class="highlight-field-blue">空帳戶</span>，不會自動刪除；確認沒問題後，可以自己把它的分頁關掉。</p>
+
+                    <h3>4、注意事項</h3>
+                    <p>● 來源帳戶還有<span class="highlight-field-blue">進行中的質押</span>（擔保品或借款尚未結清）時無法合併，請先處理完質押。</p>
+                    <p>● 單機模式、雲端+本機模式下，合併後可以用「<span class="highlight-field-blue">復原</span>」（Undo）還原，但<span class="highlight-field-blue">程式重開後就無法復原</span>了。</p>
+                    <p>● <span class="highlight-field">純雲端模式</span>下雲端資料會立刻更新，<span class="highlight-field-blue">無法復原</span>。建議合併前先用「<span class="highlight-field-blue">檔案 → 匯出目前帳戶</span>」備份。</p>
+
+                </div>
+                <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 火狐資訊. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
