@@ -36,41 +36,59 @@
                 <h2>如何匯入Excel對帳單</h2>
                 <div class="tutorial-content">
 
-                    <p>StockKeeper 支援將券商提供的 Excel 對帳單一次匯入，省去逐筆輸入交易的時間。
-                        從 <span class="highlight-field">v3.1.0</span> 起，匯入功能擴充支援
-                        <span class="highlight-field">xlsx</span>、
+                    <p>StockKeeper 支援將券商提供的 Excel 對帳單一次匯入，省去逐筆輸入交易的時間，
+                        支援 <span class="highlight-field">xlsx</span>、
                         <span class="highlight-field">xls</span>、
-                        <span class="highlight-field">csv</span> 三種檔案格式
-                        <span class="feature-badge" style="margin-left:6px;">v3.1.0 擴充</span>，
-                        讓更多券商的對帳單都能直接匯入。</p>
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/匯入對帳單_v3_1_0.png" alt="支援 xlsx / xls / csv 三種格式" class="content-image">
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/匯入對帳單_v3_1_0_2.png" alt="檔案格式選擇" class="content-image">
+                        <span class="highlight-field">csv</span> 三種檔案格式。
+                        程式會自動判斷對帳單的欄位位置、資料範圍與券商用詞，大部分情況只要確認一下就能匯入。</p>
 
                     <h3>步驟一：選擇匯入對帳單功能</h3>
-                    <p>點選工具列的「檔案」並選擇「匯入Excel對帳單」:</p>
-                    <p>備註:支援 <span class="highlight-field-blue">.xlsx</span>、
-                        <span class="highlight-field-blue">.xls</span>、
-                        <span class="highlight-field-blue">.csv</span> 三種檔案格式。</p>
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單1.png" alt="開啟調整顯示欄位dialog的按鈕" class="content-image">
-                    <h3>步驟二：依序設定匯入對帳單的對應欄位</h3>
-                    <p>選取對帳單之後會跳出一個對話框，程式會先將整個對帳單的所有內容讀進程式裡，使用者要依序設定所要讀取的欄位。</p>
-                    <p>1. 設定讀取檔案的<span class="highlight-field">起始列</span>以及<span class="highlight-field">終止列</span>。</p>
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單2.png" alt="調整顯示欄位的dialog" class="content-image">
+                    <p>先切換到要匯入的帳戶分頁，點選選單「<span class="highlight-field">檔案 → 匯入Excel對帳單</span>」，再選擇對帳單檔案。</p>
+                    <img src="../images/Tutorial/如何匯入Excel對帳單/檔案選單.png" alt="檔案選單裡的匯入Excel對帳單" class="content-image">
+                    <img src="../images/Tutorial/如何匯入Excel對帳單/匯入對帳單_v3_1_0_2.png" alt="檔案格式選擇" class="content-image">
 
-                    <p>2. 設定讀取檔案的各項對應欄位，包含『<span class="highlight-field">交易日期</span>』『<span class="highlight-field">交易種類</span>』『<span class="highlight-field">股票代碼</span>』『<span class="highlight-field">公司名稱</span>』『<span class="highlight-field">交易數量</span>』『<span class="highlight-field">成交單價</span>』及『<span class="highlight-field">手續費</span>』。
-                        <!-- <br>直接參考最上面的英文欄位 -->
-                    </p>
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單3.png" alt="調整顯示欄位的dialog" class="content-image">
-                    <p>3. 設定各種交易類型的實際用詞，例如一般買進股票在各家劵商也許會使用不同的名稱像「普通買進」「現股買進」「一般買進」等，為了讓程式可以順利判讀資料，需要自行設定這些交易在您的對帳單裡是使用什麼名詞。
-                    </p>
-                    <p>接著就可以按下確定囉!</p>
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單4.png" alt="調整顯示欄位的dialog" class="content-image">
+                    <h3>步驟二：確認自動帶入的設定（台股）</h3>
+                    <p>選好檔案後會跳出「<span class="highlight-field">匯入對帳單</span>」對話框，上方是對帳單的內容，下方是匯入設定。
+                        程式會先自動帶入，並用<span class="highlight-field-blue">黃色文字</span>說明帶入了哪些項目，請逐一確認是否正確。</p>
+                    <img src="../images/Tutorial/如何匯入Excel對帳單/匯入對話框_台股.png" alt="台股匯入對帳單對話框，已自動帶入欄位與用詞" class="content-image">
+
+                    <p><strong>1. 資料起始列、資料終止列</strong>：程式會依「交易日期」欄找出第一筆到最後一筆日期，
+                        自動排除上方的標題、表頭和下方的合計列。改了日期欄位時會重新判斷。</p>
+
+                    <p><strong>2. 欄位選擇</strong>：先依對帳單的格式選一種，再設定各欄位在對帳單的哪一欄：</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">股票代碼及股票名稱【不同欄】</span>：代碼和名稱分在兩欄（最常見）</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">股票代碼及股票名稱【同一欄】</span>：例如「2330 台積電」寫在同一格</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">僅使用股票代碼</span>、<span class="highlight-field-blue">僅使用股票名稱</span>：對帳單只有其中一種</p>
+                    <p>各欄位包含『<span class="highlight-field">交易日期</span>』『<span class="highlight-field">交易種類</span>』『<span class="highlight-field">股票代碼</span>』『<span class="highlight-field">股票名稱</span>』『<span class="highlight-field">交易數量</span>』『<span class="highlight-field">成交單價</span>』及『<span class="highlight-field">手續費</span>』。
+                        帳戶<span class="highlight-field-blue">第一次匯入</span>時，程式會依對帳單的表頭名稱（例如「成交日期」「股票代號」「成交股數」）自動找出格式與各欄位位置；
+                        之後會沿用上次的設定。</p>
+
+                    <p><strong>3. 交易種類的實際用詞</strong>：各家券商的用詞不同，例如一般買進可能叫「普通買進」「現股買進」「集買」，當沖可能叫「現沖買」「現股(沖)買進」。
+                        程式會比對對帳單內容，自動帶入常見的券商用詞；沒有自動帶入的項目，請自行填入您的對帳單上的寫法。可設定的種類有：</p>
+                    <p>&emsp;└ 現股買進、現股賣出、定期買進、當沖買進、當沖賣出</p>
+                    <p>&emsp;└ 盤中零股買進／賣出、盤後零股買進／賣出</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">融資買進</span>、<span class="highlight-field-blue">融資賣出</span>：融資的借款金額可以選「<span class="highlight-field-blue">融資成數</span>」（價金 × 成數，捨去到千元）
+                        或「<span class="highlight-field-blue">融資金額欄位</span>」（直接讀對帳單的融資金額，最準確）</p>
+
+                    <p><strong>4. 手續費折扣（事後退佣）</strong>：如果帳戶的手續費折扣設定為「<span class="highlight-field-blue">事後退佣</span>」，
+                        對話框會多一個「手續費折扣」欄位。對帳單上的手續費通常是原價，程式會依這個折扣算出退佣金額，
+                        匯入後和手動新增交易一樣顯示退佣後的手續費（當沖交易除外）。</p>
+
+                    <p>確認無誤後按下「<span class="highlight-field">確認</span>」就完成匯入了！</p>
+
+                    <h3>美股帳戶</h3>
+                    <p>在美股帳戶分頁匯入時，會開啟較簡單的「<span class="highlight-field">匯入對帳單 (美股)</span>」對話框：
+                        設定資料起訖列、各欄位（交易日期、交易種類、股票代號、交易數量、成交單價、手續費），
+                        再填入券商對「<span class="highlight-field-blue">買進</span>」「<span class="highlight-field-blue">賣出</span>」「<span class="highlight-field-blue">定期定額買進</span>」的用詞即可，
+                        其他交易類別（例如股利）會自動跳過。</p>
+                    <img src="../images/Tutorial/如何匯入Excel對帳單/匯入對話框_美股.png" alt="美股匯入對帳單對話框" class="content-image">
+
                     <h3>貼心功能</h3>
-                    <p>StockKeeper 還有個貼心的小功能，可以把程式無法判讀的部分輸出成Excel檔，提供使用者決定是否要手動新增這些未被匯入的交易紀錄。 </p>
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單5.png" alt="調整顯示欄位的dialog" class="content-image">
-                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單6.png" alt="調整顯示欄位的dialog" class="content-image">
+                    <p>勾選「<span class="highlight-field-blue">是否要把無法匯入的部分存出 Excel 供檢閱</span>」後，程式會把無法判讀的資料輸出成 Excel 檔，方便您決定是否要手動新增這些未被匯入的交易紀錄。</p>
+                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單5.png" alt="是否要把無法匯入的部分存出 Excel 供檢閱" class="content-image">
+                    <img src="../images/Tutorial/如何匯入Excel對帳單/如何匯入Excel對帳單6.png" alt="輸出的「無法匯入部分」Excel 檔" class="content-image">
 
-                    <p>另外這些設定參數都會被記錄下來，方便下次使用喔!</p>
+                    <p>這些設定都會依帳戶各自記錄下來，下次匯入同一家券商的對帳單時就不用再設定了。</p>
                     <p>如果遇到任何問題，請參考<a href="../index.html#contact">聯絡我們</a>。</p>
                 </div>
                 <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
