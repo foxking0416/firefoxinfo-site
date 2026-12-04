@@ -35,21 +35,40 @@
             <div class="container">
                 <h2>各項計算設定</h2>
                 <div class="tutorial-content">
+                    <p>每個帳戶的手續費、損益計算方式等設定都不一樣，可以在「<span class="highlight-field">各項計算設定</span>」依券商規定各自調整。設定只套用在目前的帳戶。</p>
+
                     <h3>步驟一：進入各項計算設定</h3>
-                    <p>點選面板上「各項計算設定」的按鈕：</p>
-                    <img src="../images/Tutorial/各項計算設定/各項計算設定1.png" alt="各項計算設定1" class="content-image">
+                    <p>切換到要設定的帳戶分頁，點選上方的「<span class="highlight-field">各項計算設定</span>」按鈕（按鈕上有 ⓘ 的功能，滑鼠移上去按 <span class="highlight-field-blue">F1</span> 就能直接開啟這篇教學）：</p>
+                    <img src="../images/Tutorial/各項計算設定/各項計算設定按鈕.png" alt="帳戶分頁上方的各項計算設定按鈕" class="content-image">
                     <p>這將會彈出一個視窗，顯示所有可以進階設定的計算方式。</p>
-                    <h3>步驟二：調整各項計算設定</h3>
-                    <img src="../images/Tutorial/各項計算設定/各項計算設定2.png" alt="各項計算設定2" class="content-image">
+
+                    <h3>步驟二：調整各項計算設定（台股帳戶）</h3>
+                    <img src="../images/Tutorial/各項計算設定/各項計算設定_台股.png" alt="台股帳戶的各項計算設定視窗" class="content-image">
+                    <p><span class="highlight-field">成本及損益納入質押利息與撥券費</span>：預設為勾選，股票質押的利息與撥券費會計入帳戶的總成本、總損益與年化報酬率。詳見 <a href="tutorial_股票質押.html">股票質押記帳</a>。</p>
                     <p><span class="highlight-field">補充保費</span>：預設為勾選，一般自然人皆須繳納補充保費，除非是公司戶法人才取消勾選計算補充保費。</p>
-                    <p><span class="highlight-field">整股交易最低手續費</span>：預設為20元，若券商有提供更低的最低手續費，可以自行調整此數值。</p>
-                    <p><span class="highlight-field">零股交易最低手續費</span>：預設為1元，若券商有提供更低的最低手續費，可以自行調整此數值。</p>
-                    <p><span class="highlight-field">手續費折扣方式</span>：劵商交易手續費折扣有兩種方式：『<span class="highlight-field-blue">立即折扣</span>』與『<span class="highlight-field-blue">事後退佣</span>』。雖然折扣方式不影響實際累計損益的數值，但會影響『<span class="highlight-field-blue">#現股總成本</span>』跟『<span class="highlight-field-blue">#未實現損益</span>』所呈現的數字。預設為及時折扣，可依劵商規定自行調整。</p>
-                    <p><span class="highlight-field">手續費小數計算</span>：預設為無條件捨去，可依劵商規定自行調整。</p>
-                    <p><span class="highlight-field">增資認購成本計算方式</span>：StockKeeper 之前對增資認購的交易只計入『<span class="highlight-field-blue">累計總成本</span>』，而未將其計入『<span class="highlight-field-blue">現股總成本</span>』(這是參考元大證劵App的計算方式)。但近期發現部分劵商(如華南永昌)是會將增資認購的股票計入現股總成本。預設為不計入現股總成本，可依劵商規定自行調整。</p>
-                    <p><span class="highlight-field">未實現損益計算方式</span>：預設為預扣手續費及交易稅，可依劵商規定自行調整。</p>
-                    <p><span class="highlight-field">賣出成本設定</span>：台股交易一般都是以『<span class="highlight-field-blue">先買先賣</span>』為損益計算方式。但若是公司法人戶需要做會計帳，則在賣出時會需要以『<span class="highlight-field-blue">平均價</span>』作為成本。預設為不計入現股總成本，可依劵商規定自行調整。</p>
-                    <p><span class="highlight-field">股利匯費設定</span>：除非有特別設定，否則沒有設定的股利匯費皆為10元。</p>
+                    <p><span class="highlight-field">整股交易最低手續費</span>：預設為 20 元，若券商有提供更低的最低手續費，可以自行調整此數值。</p>
+                    <p><span class="highlight-field">零股交易最低手續費</span>：預設為 1 元，若券商有提供更低的最低手續費，可以自行調整此數值。</p>
+                    <p><span class="highlight-field">手續費折扣方式</span>：券商交易手續費折扣有兩種方式：『<span class="highlight-field-blue">即時折扣</span>』與『<span class="highlight-field-blue">事後退佣</span>』。折扣方式不影響實際累計損益的數值，但會影響『<span class="highlight-field-blue">持有成本</span>』與『<span class="highlight-field-blue">未實現損益</span>』呈現的數字。預設為即時折扣，可依券商規定自行調整。</p>
+                    <p><span class="highlight-field">手續費小數計算</span>：預設為無條件捨去，可依券商規定自行調整。</p>
+                    <p><span class="highlight-field">增資認購成本計算方式</span>：增資認購的股票要不要算進『<span class="highlight-field-blue">持有成本</span>』（選項上寫的「現股總成本」就是庫存表的持有成本）。
+                        StockKeeper 原本參考元大證券 App，只把增資認購計入『<span class="highlight-field-blue">累計總成本</span>』；但部分券商（如華南永昌）會計入持有成本。預設為不計入，可依券商規定自行調整。</p>
+                    <p><span class="highlight-field">損益預扣設定</span>：計算未實現損益時要預先扣除的費用：</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">預扣交易稅及手續費</span>：預設勾選，未實現損益會先扣掉賣出時的交易稅與手續費；後面的「折扣」是預扣手續費要打幾折（例如 6 折填 6.0，預設 10.0 不打折）。</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">扣除融資利息</span>：預設勾選，有融資部位時，未實現損益會扣掉目前累積的融資利息（只影響未實現損益，累計損益不受影響）。</p>
+                    <p><span class="highlight-field">損益平衡價設定</span>：庫存表「損益平衡價」的算法：</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">持有成本（不含現金股利）</span>：以目前持有批次的成本計算（預設）。</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">累計成本（扣除已領股利）</span>：以累計總成本（除權息後）計算，已實現損益與領過的現金股利都會算進去，適合想知道「整個部位要漲到多少才不賠」的人。</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">預扣交易稅及手續費</span>：預設勾選，損益平衡價會包含賣出時的交易稅與手續費，也可以設定手續費折扣。</p>
+                    <p><span class="highlight-field">融資利率</span>：融資的年利率，預設 6.25%。按「<span class="highlight-field-blue">設定利率區間…</span>」可以依時間區間設定不同的利率，利息會自動分段計算。詳見 <a href="tutorial_融資交易.html">融資交易記帳</a>。</p>
+                    <p><span class="highlight-field">賣出成本計算設定</span>：台股交易一般都是以『<span class="highlight-field-blue">先買先賣</span>』為損益計算方式。但若是公司法人戶需要做會計帳，則在賣出時會需要以『<span class="highlight-field-blue">平均成本賣出</span>』作為成本。預設為先買先賣，可依需求自行調整。</p>
+                    <p><span class="highlight-field">漲跌色慣例</span>：損益的上漲、下跌要用哪種顏色：『<span class="highlight-field-blue">紅漲綠跌（台股慣例）</span>』或『<span class="highlight-field-blue">綠漲紅跌（美股慣例）</span>』。台股帳戶預設紅漲綠跌，美股帳戶預設綠漲紅跌。</p>
+                    <p><span class="highlight-field">股利匯費設定</span>：除非有特別設定，否則沒有設定的股利匯費皆為 10 元。可以針對個別股票設定，也能依時間區間設定不同金額，詳見 <a href="tutorial_動態匯費設定.html">動態匯費設定</a>。</p>
+
+                    <h3>美股帳戶</h3>
+                    <p>美股帳戶沒有補充保費、最低手續費、損益預扣、損益平衡價、融資等台股專屬的設定，只會顯示：</p>
+                    <p>&emsp;└ <span class="highlight-field-blue">增資認購成本計算方式</span>、<span class="highlight-field-blue">賣出成本計算設定</span>、<span class="highlight-field-blue">漲跌色慣例</span></p>
+                    <p>&emsp;└ <span class="highlight-field-blue">自動帶入的股利預扣 30% NRA 稅</span>：勾選後，自動帶入的股利會先預扣 30%；不需要預扣的股票（例如部分 ETF 的境外來源配息）可以加入排除清單。詳見 <a href="tutorial_美股雙市場.html">美股雙市場</a>。</p>
+                    <img src="../images/Tutorial/各項計算設定/各項計算設定_美股.png" alt="美股帳戶的各項計算設定視窗" class="content-image">
                 </div>
                 <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
             </div>
