@@ -63,14 +63,20 @@
                     <img src="../images/Tutorial/時序列表/Main.png" alt="時序列表主畫面" class="content-image">
 
                     <h3>1、開啟時序列表</h3>
-                    <p>在主畫面工具列上方點擊<span class="highlight-field-blue">開啟時序列表</span>按鈕，
-                        即會跳出時序列表視窗。</p>
+                    <p>在主畫面上方點擊<span class="highlight-field-blue">開啟時序列表</span>按鈕，
+                        即會跳出目前帳戶的時序列表視窗。</p>
+                    <p>● 只想看<span class="highlight-field">單一檔股票</span>：在庫存表該股票上按<span class="highlight-field-blue">右鍵 → 個股時序列表</span>，視窗只會列出這一檔的交易與報酬率。</p>
+                    <p>● 時序列表要用雲端的<span class="highlight-field">歷史股價</span>計算報酬率，<span class="highlight-field">僅雲端模式可用</span>；單機模式下按鈕會反灰。</p>
 
                     <h3>2、設定時間區段</h3>
                     <p>在視窗上方分別選擇<span class="highlight-field-blue">開始日期</span>與
                         <span class="highlight-field-blue">結束日期</span>，
                         接著按下<span class="highlight-field-blue">確認</span>，
-                        系統就會列出該區間內所有交易，並顯示：</p>
+                        系統就會列出該區間內所有交易。</p>
+                    <p>也可以直接按下方的<span class="highlight-field-blue">快速區間</span>按鈕帶入日期（結束日一律是今天）：
+                        <span class="highlight-field-blue">從1/1計算</span>、<span class="highlight-field-blue">從7/1計算</span>、<span class="highlight-field-blue">最近一年</span>、<span class="highlight-field-blue">最近半年</span>、<span class="highlight-field-blue">最近三個月</span>、<span class="highlight-field-blue">最近一個月</span>。
+                        快速區間只會把日期填好，<span class="highlight-field">還要再按確認</span>才會更新列表。</p>
+                    <p>確認後會列出該區間內所有交易，並顯示：</p>
                     <p>● <span class="highlight-field">起始日期庫存總額</span>：區間第一天的部位市值。</p>
                     <p>● <span class="highlight-field">結束日期庫存總額</span>：區間最後一天的部位市值。</p>
                     <p>● 每筆交易的<span class="highlight-field-blue">日期</span>、<span class="highlight-field-blue">股票代碼</span>、
@@ -79,7 +85,7 @@
                         <span class="highlight-field-blue">交易稅</span>、<span class="highlight-field-blue">應收付</span>等。</p>
 
                     <h3>3、計算 TWR 與 XIRR</h3>
-                    <p>按下<span class="highlight-field-blue">計算報酬率</span>，系統會自動算出：</p>
+                    <p>按下<span class="highlight-field-blue">計算報酬率</span>（要先按過確認才能按），系統會自動算出：</p>
                     <p>● <span class="highlight-field">時間加權報酬率（TWR）</span>：
                         排除「資金進出時點」造成的影響，純粹反映<span class="highlight-field-blue">投資組合本身的績效</span>，
                         是用來比較<span class="highlight-field-blue">操盤能力</span>最常見的指標，
@@ -90,22 +96,23 @@
 
                     <h3>4、區間獲利與應收付 <span class="feature-badge" style="margin-left:6px;">v3.1.0 新增</span></h3>
                     <p>時序列表新增兩個區間統計欄位：</p>
-                    <p>● <span class="highlight-field">區間獲利</span>：該段期間的實際損益金額,
-                        讓你直接看到區間內<span class="highlight-field-blue">賺了多少元</span>,不必另外換算。</p>
-                    <p>● <span class="highlight-field">應收付</span>：把該區間內所有交易的應收應付加總,
+                    <p>● <span class="highlight-field">區間獲利(除權息後)</span>：該段期間的實際損益金額（配息、配股都已算進去），
+                        讓你直接看到區間內<span class="highlight-field-blue">賺了多少元</span>，不必另外換算。</p>
+                    <p>● <span class="highlight-field">應收付</span>：把該區間內所有交易的應收應付加總，
                         一眼看出區間內<span class="highlight-field-blue">資金實際進出</span>的總額。</p>
-                    <img src="../images/Tutorial/時序列表/時序列表新功能.png" alt="時序列表新增區間獲利與應收付欄位" class="content-image">
+                    <img src="../images/Tutorial/時序列表/時序列表新功能.png" alt="時序列表的快速區間按鈕、區間獲利(除權息後)與應收付" class="content-image">
 
                     <h3>5、從走勢圖直接框選開啟 <span class="feature-badge" style="margin-left:6px;">v3.1.0 新增</span></h3>
-                    <p>在<span class="highlight-field">帳戶持股走勢圖</span>上用滑鼠<span class="highlight-field">框選一段日期區間</span>，
-                        時序列表會以該區間自動開啟,
-                        免去切換頁面手動輸入日期的步驟。</p>
+                    <p>在<span class="highlight-field">帳戶持股走勢圖</span>上按住<span class="highlight-field">滑鼠中鍵拖曳</span>框選一段日期區間，
+                        工具列會出現選取範圍與<span class="highlight-field-blue">開啟時序列表</span>按鈕，按下去時序列表就會以該區間開啟，
+                        免去手動輸入日期的步驟（從個股走勢圖框選，開的就是個股時序列表）。</p>
                     <p><a href="tutorial_庫存損益走勢圖表.html" class="highlight-field">→ 查看走勢圖表詳細教學</a></p>
 
                     <h3>6、自訂欄位與排序</h3>
                     <p>● 點擊<span class="highlight-field-blue">自訂欄位</span>可調整列表中要顯示的欄位。</p>
                     <p>● 切換<span class="highlight-field-blue">由遠到近</span>或<span class="highlight-field-blue">由近到遠</span>，
                         可依需求排序交易列表。</p>
+                    <p>● 左上角的 <span class="highlight-field-blue">Excel</span> / <span class="highlight-field-blue">PDF</span> 按鈕可以把目前的列表匯出。</p>
 
                     <h3>7、實用情境</h3>
                     <p>● <span class="highlight-field">年度績效檢視</span>：設定 1/1 ~ 12/31，
