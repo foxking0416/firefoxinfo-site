@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>教學：庫存損益走勢圖表 - StockKeeper</title>
-    <meta name="description" content="StockKeeper 庫存損益走勢圖表教學：同時呈現庫存淨值與累計損益走勢，一眼看出庫存變多是因為投入本金，還是真的有賺到錢。">
+    <meta name="description" content="StockKeeper 庫存損益走勢圖表教學：同時呈現庫存淨值與損益走勢，一眼看出庫存變多是因為投入本金，還是真的有賺到錢；並提供年度／季／月區間報酬率與大盤比較。">
     <link rel="canonical" href="https://www.firefoxinfo.com/StockKeeper/tutorials/tutorial_庫存損益走勢圖表.html">
 
     <meta property="og:type" content="article">
@@ -57,44 +57,73 @@
                     <p>很多投資者都有一個困擾：庫存淨值看起來持續變多，
                         但其實分不清楚到底是<span class="highlight-field">本金一直投入變多</span>，
                         還是<span class="highlight-field">真的有賺到錢</span>。</p>
-                    <p>v3.0.0 新增的<span class="highlight-field">庫存損益走勢圖表</span>，
+                    <p><span class="highlight-field">庫存損益走勢圖表</span>
                         會將<span class="highlight-field-blue">庫存淨值</span>與
-                        <span class="highlight-field-blue">累計損益</span>同時繪製在一張圖上，
-                        讓兩者的差距與趨勢一目了然。</p>
+                        <span class="highlight-field-blue">損益</span>同時繪製在一張圖上，
+                        讓兩者的差距與趨勢一目了然；下方還有<span class="highlight-field-blue">區間報酬率</span>，
+                        可以看每一年、每一季的績效，並和大盤比較。</p>
                     <img src="../images/Tutorial/庫存損益走勢圖表/Main.png" alt="庫存損益走勢圖表主畫面" class="content-image">
 
-                    <h3>1、走勢圖如何解讀</h3>
+                    <h3>1、如何開啟</h3>
+                    <p>● <span class="highlight-field">整個帳戶</span>：在庫存總覽上方按
+                        <span class="highlight-field-blue">開啟歷史庫存損益圖表</span>，會依該帳戶所有交易逐日計算。</p>
+                    <p>● <span class="highlight-field">單一股票</span>：在股票清單上按右鍵，選
+                        <span class="highlight-field-blue">個股歷史庫存損益圖表</span>，只畫這一檔，每一檔各開一個視窗。</p>
+                    <p>● <span class="highlight-field">多個帳戶合計</span>：在<a href="tutorial_帳戶匯總.html" class="highlight-field">帳戶匯總</a>中按
+                        <span class="highlight-field-blue">庫存損益圖表</span>，會把勾選帳戶的淨值與損益逐日相加。</p>
+                    <p>走勢圖需要逐日的歷史股價，<span class="highlight-field">僅雲端模式可用</span>，單機模式下按鈕與右鍵選項會停用。</p>
+                    <p>圖表開著時，交易資料有變動可以按左上角<span class="highlight-field-blue">重新計算</span>，直接更新同一個視窗。</p>
+
+                    <h3>2、走勢圖如何解讀</h3>
                     <p>圖中藍線為<span class="highlight-field-blue">庫存淨值</span>（目前持有部位的總市值），
-                        綠線為<span class="highlight-field-blue">累計損益</span>（已實現 + 未實現損益的總和）。</p>
+                        綠線為<span class="highlight-field-blue">損益</span>（已實現 + 未實現損益的總和）。</p>
                     <p>● <span class="highlight-field">兩條線同步上升</span>：代表庫存增加是來自獲利，是健康的成長。</p>
                     <p>● <span class="highlight-field">藍線上升、綠線停滯</span>：代表庫存增加主要來自新投入的本金，
                         並非實際獲利。</p>
-                    <p>● <span class="highlight-field">藍線下降、綠線下降</span>：代表市值與累計損益同時減少，
+                    <p>● <span class="highlight-field">藍線下降、綠線下降</span>：代表市值與損益同時減少，
                         可能是市場修正或停損出場所致。</p>
 
-                    <h3>2、查看任一日期的詳細數值</h3>
+                    <h3>3、查看任一日期的詳細數值</h3>
                     <p>將滑鼠移動到圖表上的任一位置，會顯示該日期的<span class="highlight-field-blue">庫存淨值</span>與
-                        <span class="highlight-field-blue">損益金額</span>，方便快速比對任意時點的狀況。</p>
+                        <span class="highlight-field-blue">損益</span>，方便快速比對任意時點的狀況。</p>
                     <img src="../images/Tutorial/庫存損益走勢圖表/走勢圖_tooltip.png" alt="走勢圖游標提示" class="content-image">
 
-                    <h3>3、自由縮放</h3>
+                    <h3>4、區間報酬率 <span class="feature-badge" style="margin-left:6px;">v3.7.0 新增</span></h3>
+                    <p>走勢圖下方的報酬率區塊，可以從上方的下拉選單切換：</p>
+                    <p>● <span class="highlight-field">年度／季／月報酬率</span>：長條圖，每個區間各自的報酬率；
+                        今年（或本季、本月）會算到最新一天。</p>
+                    <p>● <span class="highlight-field">滾動一年報酬率</span>：曲線，每一點是「從這一天往前一年」的報酬率，
+                        適合看績效在不同時期的起伏。</p>
+                    <p>報酬率以<span class="highlight-field-blue">時間加權報酬率（TWR）</span>計算，
+                        加碼或減碼不會影響報酬率，比較能看出每一段期間「選股和進出」本身的表現。</p>
+                    <p>勾選上方的<span class="highlight-field-blue">對照 0050</span>（美股帳戶為<span class="highlight-field-blue">對照 SPY</span>），
+                        會在旁邊並排畫出同期間買進持有大盤、股利再投入的報酬率；滑鼠移到長條上，會顯示兩者的報酬率與差距。
+                        台股＋美股的帳戶匯總會同時列出 0050 與 SPY。</p>
+                    <p>上下兩塊圖中間的分隔線可以用滑鼠拖拉，調整兩者的高度。</p>
+                    <img src="../images/Tutorial/庫存損益走勢圖表/區間報酬率.png" alt="年度報酬率與對照 0050" class="content-image">
+
+                    <h3>5、自由縮放</h3>
                     <p>圖表支援自由縮放，操作方式如下：</p>
                     <p>● <span class="highlight-field">水平縮放</span>：按住 <span class="highlight-field-blue">Ctrl</span> + 滑鼠滾輪。</p>
                     <p>● <span class="highlight-field">垂直縮放</span>：按住 <span class="highlight-field-blue">Shift</span> + 滑鼠滾輪。</p>
-                    <p>● 想恢復原始比例，按下左上角<span class="highlight-field-blue">重置縮放</span>即可。</p>
+                    <p>● 按住左鍵拖曳可以平移；下方報酬率區塊的時間軸會跟著上方一起縮放。</p>
+                    <p>● 想恢復原始比例，按下上方的<span class="highlight-field-blue">重置縮放</span>即可。</p>
 
-                    <h3>4、框選日期區間，直接開啟時序列表 <span class="feature-badge" style="margin-left:6px;">v3.1.0 新增</span></h3>
-                    <p>在走勢圖上<span class="highlight-field">用滑鼠框選一段日期區間</span>，
-                        程式會自動將該區間帶入時序列表並立即開啟，
+                    <h3>6、框選日期區間，開啟時序列表</h3>
+                    <p>在走勢圖上<span class="highlight-field">按住滑鼠中鍵（滾輪）拖曳</span>，框選一段日期區間，
+                        上方會顯示<span class="highlight-field-blue">選取範圍</span>，並出現
+                        <span class="highlight-field-blue">開啟時序列表</span>按鈕。</p>
+                    <p>按下按鈕，就會把這段區間帶入時序列表並開啟，
                         立即看到這段期間的<span class="highlight-field-blue">所有交易明細</span>與
-                        <span class="highlight-field-blue">TWR / XIRR 報酬率</span>。</p>
-                    <p>過去需要「看完走勢圖再切回時序列表手動輸入日期」的兩段操作，現在一個框選動作就完成。</p>
+                        <span class="highlight-field-blue">TWR / XIRR 報酬率</span>。
+                        想取消框選，在圖上按一下中鍵即可。</p>
                     <img src="../images/Tutorial/庫存損益走勢圖表/框選日期.png" alt="走勢圖上框選日期區間" class="content-image">
+                    <p>帳戶匯總的走勢圖是多個帳戶合計，沒有單一帳戶的時序列表可以開，因此不提供這個按鈕。</p>
                     <p><a href="tutorial_時序列表.html" class="highlight-field">→ 查看時序列表詳細教學</a></p>
 
-                    <h3>5、匯出圖表</h3>
-                    <p>點擊上方的<span class="highlight-field-blue">匯出 PNG</span>或<span class="highlight-field-blue">匯出 JPG</span>，
-                        即可將目前的走勢圖儲存為圖片檔，
+                    <h3>7、匯出圖表</h3>
+                    <p>點擊上方的<span class="highlight-field-blue">匯出 PNG</span>或<span class="highlight-field-blue">匯出 JPG</span>
+                        （或在圖上按右鍵），即可將目前的走勢圖儲存為圖片檔，
                         可作為投資紀錄、月報整理或自我檢討的素材。</p>
 
                 </div>
