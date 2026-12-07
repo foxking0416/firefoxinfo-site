@@ -57,13 +57,17 @@
                     <p>有沒有想過：「<span class="highlight-field">2023 年 5 月那一天，我手上到底有哪些股票？當時的損益又是多少？</span>」</p>
                     <p>v3.0.0 新增的<span class="highlight-field">歷史回溯</span>功能，讓你只要選定任意一天，
                         主畫面會立刻切換成<span class="highlight-field-blue">該日期的實際持股狀態</span>，
-                        包含庫存張數、收盤價、市值、現股總成本、未實現損益、已實現損益等所有欄位。</p>
-                    <img src="../images/Tutorial/歷史回溯/Main.png" alt="歷史回溯按鈕位置" class="content-image">
+                        包含庫存張數、收盤價、市值、持有成本、未實現損益、已實現損益等所有欄位。</p>
+                    <p>※ 回溯需要雲端的歷史股價，<span class="highlight-field">僅雲端模式可用</span>，單機模式下日期欄與按鈕會是灰色的。</p>
+                    <img src="../images/Tutorial/歷史回溯/Main.png" alt="回溯到 2025/04/09 的庫存總覽，表頭變成紅色" class="content-image">
 
                     <h3>1、回溯到指定日期</h3>
-                    <p>在主畫面工具列上方選擇要回溯的<span class="highlight-field-blue">日期</span>，
+                    <p>在庫存總覽上方、「各項計算設定」旁邊選擇要回溯的<span class="highlight-field-blue">日期</span>，
                         接著點擊<span class="highlight-field-blue">回溯到指定日期</span>按鈕，
-                        畫面所有欄位都會立即重新計算為該日期的真實狀態。</p>
+                        畫面所有欄位都會重新計算為該日期的真實狀態，收盤價欄位會顯示成該日期（例如「04/09 收盤價」），表頭也會變成紅色，提醒你目前正在回溯。</p>
+                    <p>● 回溯是<span class="highlight-field">每個帳戶各自設定</span>的，回溯 A 帳戶不會影響 B 帳戶。</p>
+                    <p>● 如果選的日期剛好是假日或沒有股價，會自動往前找最近有股價的交易日（最多往前找 30 個交易日），並把日期欄改成實際使用的日期。</p>
+                    <p>● 某檔股票在回溯日剛好沒有成交（例如停牌），會改用之前最近一筆的收盤價。</p>
                     <p>你可以拿來：</p>
                     <p>● 檢視某次重大行情前後（例如除權息日、財報日）持股組合的變化。</p>
                     <p>● 對照<span class="highlight-field">當時下單決策</span>與<span class="highlight-field">後續結果</span>，做為交易檢討的依據。</p>
@@ -72,7 +76,7 @@
 
                     <h3>2、解除回溯</h3>
                     <p>當你看完歷史狀態，點擊<span class="highlight-field-blue">解除回溯日期</span>按鈕，
-                        畫面就會回到<span class="highlight-field">最新即時資料</span>，不會影響你的交易紀錄。</p>
+                        畫面就會回到<span class="highlight-field">最新資料</span>，不會影響你的交易紀錄。</p>
 
                     <h3>3、與時序列表搭配使用</h3>
                     <p>歷史回溯功能還可以搭配新版的<span class="highlight-field">時序列表</span>使用：
@@ -83,7 +87,7 @@
                     <h3>4、注意事項</h3>
                     <p>● 回溯日期僅影響<span class="highlight-field-blue">畫面顯示</span>，不會修改任何已輸入的交易資料。</p>
                     <p>● 回溯期間<span class="highlight-field">不建議新增 / 修改交易</span>，請先解除回溯後再進行操作。</p>
-                    <p>● 若回溯日期早於該股票第一筆交易日，該股票會以<span class="highlight-field-blue">無持股</span>狀態呈現。</p>
+                    <p>● 若回溯日期早於該股票第一筆交易日，該股票在回溯畫面中<span class="highlight-field-blue">不會出現</span>。</p>
 
                 </div>
                 <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
