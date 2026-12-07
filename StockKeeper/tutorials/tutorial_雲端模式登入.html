@@ -51,11 +51,11 @@
     <main>
         <section class="tutorial-detail-section">
             <div class="container">
-                <h2>啟動模式選擇：單機、雲端、雲端（本機儲存）</h2>
+                <h2>啟動模式選擇：單機、雲端、雲端（本機存檔）</h2>
                 <div class="tutorial-content">
 
                     <p>StockKeeper 從 <span class="highlight-field">v3.0.0</span> 起支援雲端模式，
-                        <span class="highlight-field">v3.1.0</span> 再新增<span class="highlight-field">雲端模式（本機儲存）</span>，
+                        <span class="highlight-field">v3.1.0</span> 再新增<span class="highlight-field">雲端模式（本機存檔）</span>，
                         現在啟動程式時會出現<span class="highlight-field-blue">啟動模式選擇視窗</span>，
                         共有三種模式可選。</p>
                     <!-- <img src="../images/Tutorial/雲端模式/Main.png" alt="啟動模式選擇視窗" class="content-image"> -->
@@ -67,38 +67,46 @@
                     <p>適合對隱私要求最高、且不需要進階統計功能的使用者。</p>
                     <img src="../images/Tutorial/雲端模式/單機模式.png" alt="單機模式" class="content-image">
 
-                    <h3>2、雲端模式（本機儲存）<span class="feature-badge" style="margin-left:6px;">v3.1.0 新增</span></h3>
+                    <h3>2、雲端模式（本機存檔）<span class="feature-badge" style="margin-left:6px;">v3.1.0 新增</span></h3>
                     <p>使用 <span class="highlight-field">Google 帳號登入</span>，可以享有
                         <span class="highlight-field">進階統計功能</span>，
                         但<span class="highlight-field">交易資料仍然儲存在本機電腦</span>，
                         <span class="highlight-field-blue">不會上傳到雲端資料庫</span>。</p>
                     <p>適合在意資料隱私、又想使用進階分析功能的使用者 ── 兼顧兩邊。</p>
-                    <img src="../images/Tutorial/雲端模式/雲端模式_本機存檔.png" alt="雲端模式（本機儲存）" class="content-image">
+                    <p>登入後視窗標題列會顯示「帳號（本機儲存）」，代表目前是這個模式。</p>
+                    <img src="../images/Tutorial/雲端模式/雲端模式_本機存檔.png" alt="雲端模式（本機存檔）" class="content-image">
 
                     <h3>3、雲端模式</h3>
                     <p>使用 <span class="highlight-field">Google 帳號登入</span>後，交易資料會
                         <span class="highlight-field">儲存在雲端伺服器</span>。
                         瀏覽器會開啟 Google 認證頁面，完成授權即可登入您的專屬雲端帳號。</p>
                     <p>● 不同電腦登入<span class="highlight-field">同一個 Google 帳號</span>即可看到同一份資料，多裝置同步。</p>
-                    <p>● 首次登入時，若偵測到本機有單機檔案，會主動詢問是否要<span class="highlight-field">自動匯入雲端</span>，無痛轉移。</p>
-                    <p>● 隨時可將雲端資料<span class="highlight-field">下載到本機備份</span>，資料不會被雲端版綁住。</p>
+                    <p>● 首次登入且雲端還沒有資料時，會詢問要<span class="highlight-field">匯入本地資料</span>（把單機模式的資料匯入並上傳雲端）還是<span class="highlight-field">全新開始</span>，無痛轉移。</p>
+                    <p>● 隨時可從<span class="highlight-field-blue">檔案 → 匯出目前帳戶</span>把帳戶資料匯出成檔案備份，資料不會被雲端版綁住。</p>
                     <img src="../images/Tutorial/雲端模式/雲端模式.png" alt="雲端模式" class="content-image">
 
                     <h3>4、三種模式比較</h3>
                     <p>● <span class="highlight-field-blue">單機模式</span>：不需登入、本機儲存、僅基本功能。</p>
-                    <p>● <span class="highlight-field-blue">雲端模式（本機儲存）</span>：登入帳號、本機儲存、有進階統計功能。</p>
+                    <p>● <span class="highlight-field-blue">雲端模式（本機存檔）</span>：登入帳號、本機儲存、有進階統計功能。</p>
                     <p>● <span class="highlight-field-blue">雲端模式</span>：登入帳號、雲端儲存、有進階統計功能、多裝置同步。</p>
 
-                    <h3>5、版本更新提示</h3>
-                    <p>從 v3.0.0 起，當有新版本釋出時，程式會主動跳出<span class="highlight-field">發現新版本</span>視窗，
-                        點擊<span class="highlight-field-blue">前往下載</span>即可直接前往最新版下載頁面，
-                        不再需要自行到網站確認。</p>
-                    <img src="../images/Tutorial/雲端模式/新版本提示.png" alt="新版本提示" class="content-image">
+                    <h3>5、登出</h3>
+                    <p>雲端模式下從<span class="highlight-field-blue">檔案 → 登出</span>，可以選擇
+                        <span class="highlight-field">登出並回到啟動畫面</span>（重新選擇啟動模式或換帳號登入）或
+                        <span class="highlight-field">登出並關閉程式</span>。單機模式沒有登出。</p>
 
-                    <p>使用者也可以隨時從<span class="highlight-field-blue">關於</span>視窗確認目前版本與最新版本資訊。</p>
+                    <h3>6、版本更新提示</h3>
+                    <p>當有新版本釋出時，程式啟動後會主動跳出<span class="highlight-field">發現新版本</span>視窗，不需要自行到網站確認：</p>
+                    <p>● <span class="highlight-field">安裝版</span>：按<span class="highlight-field-blue">立即更新</span>，會自動下載並安裝，裝完自動重新啟動。</p>
+                    <img src="../images/Tutorial/雲端模式/新版本提示.png" alt="發現新版本視窗（安裝版）" class="content-image">
+                    <p>● <span class="highlight-field">免安裝版</span>：按<span class="highlight-field-blue">前往下載</span>選擇存檔位置下載 zip，解壓縮後取代原本的資料夾即可。</p>
+                    <img src="../images/Tutorial/雲端模式/新版本提示_免安裝版.png" alt="發現新版本視窗（免安裝版）" class="content-image">
+                    <p>點<span class="highlight-field-blue">查看完整更新說明</span>可以先看這一版改了什麼；按<span class="highlight-field-blue">略過此版本</span>，之後就不會再提示同一個版本。</p>
+
+                    <p>也可以隨時從<span class="highlight-field-blue">說明 → 檢查更新</span>手動檢查，或從<span class="highlight-field-blue">說明 → 關於</span>確認目前版本與最新版本資訊。</p>
                     <img src="../images/Tutorial/雲端模式/關於.png" alt="關於視窗" class="content-image">
 
-                    <h3>6、關於雲端版營運</h3>
+                    <h3>7、關於雲端版營運</h3>
                     <p>雲端版的爬蟲、資料庫、伺服器、數位認證每月需要支付數千元的營運成本，
                         因此後續會逐步推出付費方案，讓有需求的使用者可以更穩定地使用雲端服務。
                         <span class="highlight-field">單機版仍會持續維護</span>，使用者可依需求選擇適合自己的模式。</p>
