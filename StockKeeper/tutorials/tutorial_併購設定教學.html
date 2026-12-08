@@ -91,22 +91,26 @@
 
                     <h3>2、調整或停用自動帶入的內容</h3>
                     <p>自動帶入後仍保留完整彈性：</p>
-                    <p>● <span class="highlight-field">取消套用</span>：即使有自動帶入的併購資料，仍可選擇「<span class="highlight-field-blue">不套用</span>」，
+                    <p>● <span class="highlight-field">取消套用</span>：自動帶入的資料無法編輯或刪除，但可以點該列的「<span class="highlight-field-blue">套用</span>」欄取消勾選，
                         程式就不會使用這筆併購資料。</p>
-                    <p>● <span class="highlight-field">手動覆寫</span>：覺得自動帶入的條件不正確時，可直接手動輸入新的併購條件，
-                        系統會以<span class="highlight-field">手動輸入為主</span>。</p>
+                    <p>● <span class="highlight-field">手動覆寫</span>：覺得自動帶入的條件不正確時，可直接手動輸入同一家消滅公司的併購條件，
+                        系統會以<span class="highlight-field">手動輸入為主</span>，原本那筆自動資料的「套用」欄會變成紅色叉叉，表示改用手動設定。</p>
 
                     <h3>3、手動設定併購（單機模式或自訂時使用）</h3>
-                    <p>單機模式不會自動帶入併購資料，需要使用者自行輸入。
+                    <p>單機模式不會自動帶入併購資料（第一次使用時會先帶入台新金／新光金、永豐金／京城銀兩筆當範例），其他需要使用者自行輸入。
                         雲端模式則用在<span class="highlight-field">覆寫</span>自動帶入的內容、或補上自動資料未涵蓋的併購時。</p>
 
                     <h4>步驟一：開啟併購設定</h4>
-                    <p>點選工具列的「設定」並選擇「公司併購設定」：</p>
+                    <p>點選工具列的「設定」並選擇「公司併購設定（台股）」：</p>
                     <img src="../images/Tutorial/併購設定/併購設定1.png" alt="開啟併購設定的按鈕" class="content-image">
 
                     <h4>步驟二：檢視及編輯已存在的併購，或新增併購</h4>
-                    <p>開啟併購設定功能後，會看到已經存在的併購資料，從這邊可以<span class="highlight-field">編輯</span>或<span class="highlight-field">刪除</span>現有的併購資料，也可以<span class="highlight-field">新增</span>新的併購資料。</p>
-                    <img src="../images/Tutorial/併購設定/併購設定2.png" alt="併購設定視窗" class="content-image">
+                    <p>開啟併購設定功能後，會看到所有的併購資料，「<span class="highlight-field-blue">來源</span>」欄標示是自動帶入還是手動設定：</p>
+                    <p>● 按最下方「<span class="highlight-field-blue">新增併購交易</span>」可以新增手動設定。</p>
+                    <p>● 手動設定的資料：<span class="highlight-field">雙擊該列</span>可以編輯，<span class="highlight-field">按右鍵</span>可以刪除（刪除後會恢復使用自動帶入的資料）。</p>
+                    <p>● 自動帶入的資料無法編輯或刪除，只能用「套用」欄決定要不要使用。</p>
+                    <p>● 上方搜尋框可以輸入消滅公司或存續股，按 Enter 跳到下一筆。</p>
+                    <img src="../images/Tutorial/併購設定/併購設定2.png" alt="所有併購資料視窗，2888 新光金有手動設定，自動那筆顯示紅色叉叉" class="content-image">
 
                     <p>設定併購條件時，至少要從『普通股』、『特別股』、『現金』裡面選擇一個，不然就不予通過。</p>
                     <div class="image-row">
@@ -118,11 +122,11 @@
                     <img src="../images/Tutorial/併購設定/併購設定5.png" alt="併購設定完成的結果" class="content-image">
 
                     <h3>4、計算參考</h3>
-                    <p>被併購消滅的股票，他的<span class="highlight-field">現股成本（劵商 App 顯示成本）</span>會被挪進存續的股票裡，但若是存續股票不只一支（例如 2887 台新金及 2887I 台新辛種特別股），那麼現股成本只會被挪進主要股票，不會挪進特別股裡。</p>
+                    <p>被併購消滅的股票，他的<span class="highlight-field">持有成本（券商 App 顯示成本）</span>會被挪進存續的股票裡，但若是存續股票不只一支（例如 2887 台新金及 2887I 台新辛種特別股），那麼持有成本只會被挪進主要股票，不會挪進特別股裡。</p>
                     <p>被併購消滅的股票，他的<span class="highlight-field">累計損益</span>會繼續被保留在原始這支股票裡。因為併購時也有可能沒有換股，單純只是現金溢價收購。</p>
 
                     <br>
-                    <p>下面用修改過的併購條件來解釋計算原理（台新新光合併實際上沒有現金，但這邊多增加 1 元現金來說明有現金時的併購狀況）：</p>
+                    <p>下面用修改過的併購條件來解釋計算原理（台新新光合併實際上沒有現金，但這邊多增加 1 元現金來說明有現金時的併購狀況；截圖為舊版畫面，「現股總成本」現在叫「持有成本」，「(不含息)」欄位現在依設定顯示「(除權息後)」或「(未除權息)」）：</p>
                     <img src="../images/Tutorial/併購設定/併購設定6.png" alt="計算示範 1" class="content-image">
                     <img src="../images/Tutorial/併購設定/併購設定7.png" alt="計算示範 2" class="content-image">
                     <img src="../images/Tutorial/併購設定/併購設定8.png" alt="計算示範 3" class="content-image">
