@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>火狐資訊 FoxInfo - 聯絡資訊</title>
+  <meta name="description" content="火狐資訊 FoxInfo 聯絡資訊：公司首頁與電子郵件。">
+  <link rel="canonical" href="https://www.firefoxinfo.com/intro.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="火狐資訊 FoxInfo">
+  <meta property="og:title" content="火狐資訊 FoxInfo - 聯絡資訊">
+  <meta property="og:description" content="火狐資訊 FoxInfo 聯絡資訊。">
+  <meta property="og:url" content="https://www.firefoxinfo.com/intro.html">
+  <meta property="og:image" content="https://www.firefoxinfo.com/StockKeeper/images/hero/main-app.png">
+  <meta property="og:locale" content="zh_TW">
+
+  <link rel="icon" href="/FoxInfo.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="/FoxInfo.ico">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <style>
+    :root {
+      --primary-color: #f77f00;
+      --primary-hover: #ff9020;
+      --bg-color: #0e0e0e;
+      --card-bg: #1a1a1a;
+      --card-border: rgba(255,255,255,0.08);
+      --text-color: #e8e8e8;
+      --text-dim: #a0a0a0;
+      --text-muted: #6a6a6a;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: 'Microsoft JhengHei', 'PingFang TC', 'Heiti TC', 'Noto Sans TC', 'Segoe UI', Arial, sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 48px 0 24px;
+      text-align: center;
+      background: radial-gradient(ellipse 70% 60% at 50% 20%, rgba(247,127,0,0.12), transparent 70%);
+    }
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand-logo {
+      width: 96px;
+      height: 96px;
+    }
+    .brand-name {
+      font-size: 1.6em;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .brand-name .en {
+      color: var(--text-dim);
+      font-weight: 500;
+      font-size: 0.65em;
+      display: block;
+      margin-top: 4px;
+      letter-spacing: 3px;
+    }
+
+    main {
+      flex: 1;
+      padding: 24px 0 32px;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .contact-list li {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      margin-bottom: 10px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .contact-list li:last-child { margin-bottom: 0; }
+    .contact-list li:hover {
+      border-color: rgba(247,127,0,0.4);
+      background: rgba(247,127,0,0.04);
+    }
+    .contact-icon {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(247,127,0,0.15);
+      color: var(--primary-color);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1em;
+    }
+    .contact-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .contact-label {
+      display: block;
+      font-size: 0.78em;
+      color: var(--text-muted);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    .contact-value {
+      display: block;
+      font-size: 1em;
+      color: var(--text-color);
+      font-weight: 500;
+      word-break: break-all;
+    }
+    .contact-list a {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      color: inherit;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 0 32px;
+      color: var(--text-muted);
+      font-size: 0.82em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a href="/" class="brand" title="回到火狐資訊首頁">
+        <img src="/FoxInfo.svg" alt="火狐資訊 Logo" class="brand-logo">
+        <span class="brand-name">火狐資訊<span class="en">FoxInfo</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <ul class="contact-list">
+        <li>
+          <a href="https://www.firefoxinfo.com/">
+            <span class="contact-icon"><i class="fa-solid fa-globe"></i></span>
+            <span class="contact-meta">
+              <span class="contact-label">Website</span>
+              <span class="contact-value">www.firefoxinfo.com</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:foxking0416@gmail.com">
+            <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+            <span class="contact-meta">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">foxking0416@gmail.com</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 火狐資訊 FoxInfo</p>
+    </div>
+  </footer>
+
+</body>
+</html>

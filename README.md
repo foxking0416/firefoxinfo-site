@@ -31,6 +31,8 @@
 │   ├── tutorials/              各功能教學 HTML
 │   └── download/               latest*.html 轉址到 GitHub Release（foxking0416/ScheduleCalculatorRelease）
 │
+├── intro.html                  QR Code 入口頁（名片用）；精簡聯絡卡：公司首頁 + Email，網址 /intro.html
+│
 ├── download/                   【LEGACY MIRROR】見 download/README.md
 ├── tutorials/                  【LEGACY REDIRECTS】見 tutorials/README.md
 └── updates/                    【LEGACY REDIRECTS】見 updates/README.md
