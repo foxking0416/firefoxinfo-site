@@ -36,8 +36,19 @@
                 <h2>防呆功能</h2>
                 <div class="tutorial-content">
                     <h3>不須任何設定，隨時自動檢查</h3>
-                    <p>只要庫存股數出現<span class="highlight-field">負值</span>，則表單會自動將該次及之後的交易紀錄變為紅色，提醒使用者注意資料有誤！</p>
-                    <img src="../images/Tutorial/防呆功能/防呆功能1.png" alt="防呆功能" class="content-image">
+
+                    <h3>1、存入前先提醒「庫存不足」</h3>
+                    <p>新增或編輯交易時，如果存入這筆會讓庫存變成<span class="highlight-field">負的</span>（例如賣出的股數比當時持有的還多），程式會先跳出「<span class="highlight-field-blue">庫存不足</span>」確認視窗，
+                        告訴你最多會超賣幾股。可能是更早的買進還沒輸入，或股數、日期填錯；確認沒問題仍可以按「確定」存入。</p>
+                    <img src="../images/Tutorial/防呆功能/防呆功能2.png" alt="庫存不足確認視窗" class="content-image">
+
+                    <h3>2、負庫存的交易紀錄會變紅色</h3>
+                    <p>只要庫存股數出現<span class="highlight-field">負值</span>，交易明細會自動將該次及之後的交易紀錄變為紅色，提醒使用者注意資料有誤！</p>
+                    <p>● 有融資的股票，現股與融資的股數會<span class="highlight-field-blue">分開檢查</span>，任一邊變成負的都會提醒。</p>
+                    <img src="../images/Tutorial/防呆功能/防呆功能1.png" alt="負庫存的交易紀錄變為紅色" class="content-image">
+
+                    <h3>3、交易日期在今天之後也會提醒</h3>
+                    <p>如果交易日期填成今天之後的日期，存入前會先跳確認，避免日期選錯。</p>
                 </div>
                 <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
             </div>
