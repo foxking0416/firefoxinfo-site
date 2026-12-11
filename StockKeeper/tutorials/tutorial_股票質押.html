@@ -78,7 +78,7 @@
                     <p>● <strong>撥券日、撥券費</strong>：撥券費預設 1 元/張，可以自行調整。</p>
                     <img src="../images/Tutorial/股票質押/匯入擔保品.png" alt="匯入擔保品視窗" class="content-image">
                     <p>擔保品表會顯示每檔的<span class="highlight-field-blue">擔保品市值</span>與<span class="highlight-field-blue">可貸額度</span>（市值 × 可貸成數），
-                        區塊上方的摘要則顯示全部擔保品加總的「<span class="highlight-field-blue">擔保品可貸額度</span>」；總表的庫存也會標記「<span class="highlight-field-blue">質押 N 張</span>」。</p>
+                        「擔保品」標題右邊的摘要顯示「<span class="highlight-field-blue">累積撥券費</span>」、全部擔保品加總的「<span class="highlight-field-blue">擔保品總市值</span>」與「<span class="highlight-field-blue">擔保品可貸額度</span>」；總表的庫存也會標記「<span class="highlight-field-blue">質押 N 張</span>」。</p>
 
                     <h3>4、新增借款</h3>
                     <p>點「<span class="highlight-field">新增借款</span>」，填入借款日、借款金額、借款利率與最後償還日（預設為借款日的一年半後）。</p>
@@ -108,7 +108,8 @@
                     <img src="../images/Tutorial/股票質押/撥券明細.png" alt="撥券明細視窗" class="content-image">
 
                     <h3>9、維持率與可借額度怎麼算？</h3>
-                    <p>借款不需要逐筆綁定擔保品，而是由<span class="highlight-field">整戶</span>擔保品一起支撐所有借款：</p>
+                    <p>借款不需要逐筆綁定擔保品，而是由<span class="highlight-field">整戶</span>擔保品一起支撐所有借款。
+                        「借款」標題右邊的摘要會顯示<span class="highlight-field-blue">已借總金額、累計總利息、整戶維持率、剩餘可借額度</span>：</p>
                     <p>● <strong>整戶維持率</strong> ＝ 擔保品市值合計 ÷ 已借總金額 × 100%</p>
                     <p>● <strong>擔保品可貸額度</strong> ＝ Σ（擔保品市值 × 可貸成數）</p>
                     <p>● <strong>剩餘可借額度</strong> ＝ 授信額度與擔保品可貸額度<span class="highlight-field-blue">取較小者</span> − 已借總金額（未設定授信額度時只看擔保品）</p>
@@ -120,6 +121,10 @@
                     <h3>10、質押成本納入損益與報酬率</h3>
                     <p>在「<span class="highlight-field">各項計算設定</span>」勾選「<span class="highlight-field-blue">成本及損益納入質押利息與撥券費</span>」（預設勾選），
                         質押的利息與撥券費就會計入帳戶的總成本、總損益與年化報酬率，帳戶摘要也會顯示「<span class="highlight-field-blue">累計質押成本</span>」。</p>
+
+                    <h3>11、合併帳戶時的質押紀錄</h3>
+                    <p>使用「<span class="highlight-field">檔案 → 合併帳戶</span>」時，<span class="highlight-field-blue">已結束的質押紀錄</span>（已還清的借款、利息、撥券費）會一併搬到目標帳戶。</p>
+                    <p>如果來源帳戶還有<span class="highlight-field-blue">進行中的質押</span>（還有擔保品，或借款還沒還清），因為質押跟券商綁定，程式會擋下合併。請先在來源帳戶還清借款、退券後再合併。</p>
 
                 </div>
                 <a href="../index.html#tutorials" class="button primary-button back-to-tutorials">返回教學列表</a>
