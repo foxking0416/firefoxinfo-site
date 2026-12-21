@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>版本更新紀錄 - StockKeeper</title>
-  <meta name="description" content="StockKeeper 各版本完整更新紀錄，從 v3.7.0 帳戶匯總與區間報酬率、v3.6.0 融資交易記帳、v3.5.0 回測工具與指定賣出批次、v3.4.1 效能優化與問題修正、v3.4.0 股票質押記帳與股利匯費區間、v3.3.1 問題修正、v3.3.0 併購自動帶入與外觀自訂、v3.2.1 小數股數與預扣稅、v3.2.0 台股 + 美股雙市場、v3.1.0 雲端模式（本機儲存）與走勢圖框選、v3.0.0 雲端模式與歷史回溯，到歷代功能補強與問題修正一次掌握。">
+  <meta name="description" content="StockKeeper 各版本完整更新紀錄，從 v3.7.2 配股配息紀錄與 DR 股票、v3.7.0 帳戶匯總與區間報酬率、v3.6.0 融資交易記帳、v3.5.0 回測工具與指定賣出批次、v3.4.1 效能優化與問題修正、v3.4.0 股票質押記帳與股利匯費區間、v3.3.1 問題修正、v3.3.0 併購自動帶入與外觀自訂、v3.2.1 小數股數與預扣稅、v3.2.0 台股 + 美股雙市場、v3.1.0 雲端模式（本機儲存）與走勢圖框選、v3.0.0 雲端模式與歷史回溯，到歷代功能補強與問題修正一次掌握。">
   <link rel="canonical" href="https://www.firefoxinfo.com/StockKeeper/updates/release_index.html">
 
   <meta property="og:type" content="website">
@@ -57,12 +57,53 @@
 
         <article class="changelog-content">
 
+          <!-- ========== v3.7.2 ========== -->
+          <section id="v3-7-2" class="version-section">
+            <div class="version-head">
+              <span class="version-pill">v3.7.2</span>
+              <span class="version-date">2026 / 12</span>
+              <span class="version-tag is-latest">最新</span>
+            </div>
+            <h3 class="version-title">配股配息紀錄、支援 DR 股票</h3>
+            <p>本版有兩個新功能：
+              「<span class="highlight-field">配股配息紀錄</span>」把一整年領到的股利整理成一張表；
+              另外也開始支援「<span class="highlight-field">DR 股票（臺灣存託憑證）</span>」，股利會自動帶入。
+              主畫面的按鈕也重新整理過。</p>
+
+            <h4>1、⭐ 全新功能：<span class="h4-hl">配股配息紀錄</span></h4>
+            <p>「我今年總共領了多少股利？」現在打開一張表就知道。帳戶裡每一檔、每一次的配息配股都列在一起，最後一列是合計。</p>
+
+            <p>● <strong>每一筆都看得到細節</strong>：持有股數、每股股利、現金股利、配股股數、入帳日、補充保費、匯費與<span class="highlight-field-blue">實收現金</span>；配股會用最新收盤價<span class="highlight-field-blue">折合成金額</span>。美股帳戶則顯示預扣稅與實收現金。</p>
+
+            <p>● <strong>期間自己選</strong>：可以選年度，也可以自訂開始與結束日期；依<span class="highlight-field-blue">入帳日</span>或<span class="highlight-field-blue">除權息日</span>計算都可以。還沒發放的股利以灰字顯示。</p>
+
+            <p>● <strong>輸出 Excel 或 PDF</strong>：畫面上的表格可以直接存成檔案。</p>
+
+            <p>● 開啟方式：點帳戶分頁上方的「<span class="highlight-field-blue">報表與圖表 → 配股配息紀錄</span>」，單機模式與雲端模式都能使用。</p>
+
+            <h4>2、🌏 全新功能：<span class="h4-hl">支援 DR 股票（臺灣存託憑證）</span></h4>
+            <p>泰金寶-DR（9105）這類在證交所上市的存託憑證，現在可以和一般股票一樣記帳。</p>
+            <p>● <strong>股利自動帶入</strong>：現金股利與股票股利都會自動帶入，資料自 <span class="highlight-field-blue">2008 年</span>起。</p>
+            <p>● <strong>稅費依 DR 的規則計算</strong>：賣出的證交稅為<span class="highlight-field-blue">千分之一</span>，股利不扣二代健保補充保費；回測工具也適用。</p>
+
+            <h4>3、🎨 <span class="h4-hl">介面調整</span></h4>
+            <p>● <strong>輸出功能收進「檔案」選單</strong>：原本在主畫面下方的「輸出股票總表」、「輸出所有股票交易紀錄」、「輸出單支股票交易紀錄」，移到「<span class="highlight-field-blue">檔案</span>」選單的「匯入Excel對帳單」下面。</p>
+            <p>● <strong>歷史回溯</strong>：日期與按鈕收進帳戶分頁上方的「<span class="highlight-field-blue">歷史回溯</span>」按鈕，點開再選日期。回溯期間，按鈕列下方會顯示回溯日期與「<span class="highlight-field-blue">解除回溯</span>」按鈕，提醒你畫面上不是今天的資料。</p>
+            <p>● <strong>報表與圖表</strong>：「開啟時序列表」、「配股配息紀錄」、「開啟歷史庫存損益圖表」集中到同一個「<span class="highlight-field-blue">報表與圖表</span>」選單。</p>
+            <p>● <strong>🔥 標記</strong>：還沒用過的功能會顯示 🔥，開啟過一次就會消失。</p>
+
+            <h4>4、🛡️ <span class="h4-hl">資料安全與防呆</span></h4>
+            <p>● <strong>多台電腦使用同一個帳號</strong>：雲端資料被其他裝置改過時，上傳前會先詢問要「<span class="highlight-field-blue">仍要上傳</span>」還是「<span class="highlight-field-blue">放棄並重新下載</span>」，不會直接蓋掉。選擇放棄時，會先把這台電腦的資料備份成檔案。</p>
+            <p>● <strong>交易日期提醒</strong>：輸入的交易日期在今天之後時，會先請你確認，避免打錯日期。</p>
+            <p>● <strong>專屬的資料檔格式</strong>：交易資料的副檔名改為 <span class="highlight-field-blue">.skdata</span>，原本的檔案會自動改名，舊的 .json 檔案仍然可以開啟；使用 Windows 安裝版時，檔案會顯示 StockKeeper 的圖示。</p>
+            <p>● <strong>美股可輸入小數</strong>：美股的自訂股利與入出金，可以輸入到<span class="highlight-field-blue">小數點後兩位</span>。</p>
+          </section>
+
           <!-- ========== v3.7.0 ========== -->
           <section id="v3-7-0" class="version-section">
             <div class="version-head">
               <span class="version-pill">v3.7.0</span>
               <span class="version-date">2026 / 12</span>
-              <span class="version-tag is-latest">最新</span>
             </div>
             <h3 class="version-title">帳戶匯總、區間報酬率與大盤比較、合併帳戶</h3>
             <p>本版有三個新功能：
@@ -657,6 +698,7 @@
           <div class="toc-sticky">
             <h4 class="toc-title">版本</h4>
             <ul class="toc-list">
+              <li><a href="#v3-7-2"><span class="toc-version">v3.7.2</span><span class="toc-date">2026/12</span></a></li>
               <li><a href="#v3-7-0"><span class="toc-version">v3.7.0</span><span class="toc-date">2026/12</span></a></li>
               <li><a href="#v3-6-0"><span class="toc-version">v3.6.0</span><span class="toc-date">2026/10</span></a></li>
               <li><a href="#v3-5-0"><span class="toc-version">v3.5.0</span><span class="toc-date">2026/09</span></a></li>
